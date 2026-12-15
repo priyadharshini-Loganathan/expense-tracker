@@ -83,11 +83,11 @@ npm run dev
 Open http://localhost:5173 in your browser.
 
 ## Screenshots
-<img src="frontend/src/screenshots/Screenshot%20(49).png" width="600">
+<img src="frontend/src/screenshots/expense-home.png" width="600">
 
-<img src="frontend/src/screenshots/Screenshot%20(50).png" width="600">
+<img src="frontend/src/screenshots/add-expense.png" width="600">
 
-<img src="frontend/src/screenshots/Screenshot%20(51).png" width="600">
+<img src="frontend/src/screenshots/expense-list.png" width="600">
 
 ## Testing
 I tested these workflows manually:
