@@ -114,11 +114,12 @@ What I checked myself: I opened server.js and found app.listen inside the .then 
 Result: Code0's explanation matched my code. I learned the server does not start if MongoDB fails to connect.
 
 
-Task 2: Understanding the Task model
+Task 2: Understanding the Expense model
 Asked: Explain this schema and its validations.
-How it helped: Code0 explained each field one by one. I learned that the name field is trimmed, so extra spaces are removed.
-What I checked myself: I compared its answer with Task.js line by line. All the rules matched my code.
-Result: Code0's explanation was correct. I learned that a field with required: true cannot be left empty.
+How it helped: Code0 explained the fields and validation rules.
+What I checked myself: I compared its answer with Expense.js line by line, and tested a negative amount in the app.
+Result: The app showed "Amount must be greater than 0".
+
 
 Task 3: Reviewing the delete route
 Asked: Review this delete route for bugs.
