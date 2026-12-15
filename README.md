@@ -103,4 +103,21 @@ I tested these workflows manually:
 - No automated tests yet
 
 ## AI Development Experience (Code0)
-(write this part yourself, see below)
+Task 1: Explaining server.js
+Asked: Explain what server.js does, step by step.
+How it helped: It explained server.js in order, so I understood how the server starts.
+What I checked myself: I opened server.js and found app.listen inside the .then after mongoose.connect. I also checked the PORT line.
+Result: Code0's explanation matched my code. I learned the server does not start if MongoDB fails to connect.
+
+
+Task 2: Understanding the Task model
+Asked: Explain this schema and its validations.
+How it helped: Code0 explained each field one by one. I learned that the name field is trimmed, so extra spaces are removed.
+What I checked myself: I compared its answer with Task.js line by line. All the rules matched my code.
+Result: Code0's explanation was correct. I learned that a field with required: true cannot be left empty.
+
+Task 3: Reviewing the delete route
+Asked: Review this delete route for bugs.
+How it helped: Code0 said the route does not check if the id is valid. I had not noticed this.
+What I checked myself: I read the route code and saw there was no id check. Then I sent a delete request with the id "abc". It returned 500.
+Result: Code0 was right that the id check was missing. I learned that a bad id can cause a server error.
